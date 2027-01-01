@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <remote name="isma" fetch="https://github.com/2490Isma" />
+
+    <project path="device/samsung/grandppltedx"
+             name="android_device_samsung_grandppltedx_los24"
+             remote="isma"
+             revision="lineage-24.0" />
+
+    <project path="vendor/samsung/grandppltedx"
+             name="proprietary_vendor_samsung_grandppltedx_los24"
+             remote="isma"
+             revision="lineage-24.0" />
+</manifest>
